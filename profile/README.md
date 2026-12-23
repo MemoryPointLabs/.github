@@ -1,10 +1,12 @@
-# Memory Point Labs
+# <img src="https://memorypoint.dev/favicon.svg" width="32" height="32" alt=""> Memory Point Labs
 
 Memory Point Labs is a company that researches how people and AI agents accumulate, preserve, share, and apply knowledge, and uses these insights to build long-term memory systems.
 
-## Memory Point
+## <img src="https://memorypoint.dev/favicon.svg" width="24" height="24" alt=""> Memory Point
 
-We’re building **Memory Point** so people and AI agents can carry decisions from one task to the next. When a teammate or a different agent picks up the work, they can see what was decided, why it mattered, and when it applies.
+Long-term memory. Build and manage your knowledge to give AI agents the right context for each task.
+
+[Get started with Memory Point](https://github.com/MemoryPointLabs/memorypoint#quick-start)
 
 ## Memory Point Research
 
